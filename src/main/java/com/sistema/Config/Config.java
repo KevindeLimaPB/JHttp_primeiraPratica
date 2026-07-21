@@ -4,9 +4,9 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class Config {
-    public static final String URL = "jdbc:mysql://localhost:3306/banconovo";
-    public static final String USER = "root";
-    public static final String PASSWORD = "171106KE#VI#N#*";
+    public static final String URL = "jdbc:mysql://localhost:";
+    public static final String USER = "";
+    public static final String PASSWORD = "";
 
     static {
         try {
